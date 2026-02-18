@@ -33,8 +33,8 @@ function App() {
       <div className="w-full max-w-md bg-white p-8 md:p-12 space-y-8 border border-gray-200 shadow-sm rounded-xl">
 
         <div className="text-center space-y-2">
-          <h1 className="text-3xl font-bold tracking-tighter">Get in touch</h1>
-          <p className="text-gray-500 text-sm">Fill out the form below to send me a message.</p>
+          {/* <h1 className="text-3xl font-bold tracking-tighter">Get in touch</h1>
+          <p className="text-gray-500 text-sm">Fill out the form below to send me a message.</p> */}
         </div>
 
         <form ref={form} onSubmit={sendEmail} className="space-y-6">
